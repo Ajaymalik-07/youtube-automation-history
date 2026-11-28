@@ -1548,6 +1548,48 @@
       "url": "https://www.youtube.com/watch?v=62XNe_M21ms",
       "date_ist": "2026-11-28T02:18:41.534045+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "This 4000YearOld Sacred: Why Did This 4,000-Year-Old Sacred River...",
+      "url": "https://www.youtube.com/watch?v=A0ImxoNcHxk",
+      "date_ist": "2026-11-29T02:42:40.436809+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why did the Nile reverse flow to build the pyramids? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=-g82B6fzBs8",
+      "date_ist": "2026-11-29T02:45:41.523987+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Mesopotamian Gods Demanded This Bizarre Sacrifice! #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=CRZl3ANSD-4",
+      "date_ist": "2026-11-29T02:47:49.865258+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Cities Without Kings: The Indus Valley Mystery!...",
+      "url": "https://www.youtube.com/watch?v=biSyYwEK5Mc",
+      "date_ist": "2026-11-29T02:51:09.221236+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Did a Massive River Actually Shape the Vedas? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=S6_ktkTcZkM",
+      "date_ist": "2026-11-29T02:54:01.865475+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Saraswati River Collapse: The Ghost River That...",
+      "url": "local://pending_quota_reset/final_video.mp4",
+      "date_ist": "2026-11-29T03:11:16.513152+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -1577,7 +1619,7 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-11-29",
+  "last_longform_date": "2026-11-30",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
@@ -1913,5 +1955,15 @@
   "last_short_pub_2026-11-29_22": true,
   "last_short_pub_2026-11-29_22_url": "https://www.youtube.com/watch?v=EegJXHG-Kdk",
   "last_longform_pub_2026-11-29": true,
-  "last_longform_pub_2026-11-29_url": "https://www.youtube.com/watch?v=62XNe_M21ms"
+  "last_longform_pub_2026-11-29_url": "https://www.youtube.com/watch?v=62XNe_M21ms",
+  "last_short_pub_2026-11-30_9": true,
+  "last_short_pub_2026-11-30_9_url": "https://www.youtube.com/watch?v=A0ImxoNcHxk",
+  "last_short_pub_2026-11-30_12": true,
+  "last_short_pub_2026-11-30_12_url": "https://www.youtube.com/watch?v=-g82B6fzBs8",
+  "last_short_pub_2026-11-30_16": true,
+  "last_short_pub_2026-11-30_16_url": "https://www.youtube.com/watch?v=CRZl3ANSD-4",
+  "last_short_pub_2026-11-30_19": true,
+  "last_short_pub_2026-11-30_19_url": "https://www.youtube.com/watch?v=biSyYwEK5Mc",
+  "last_short_pub_2026-11-30_22": true,
+  "last_short_pub_2026-11-30_22_url": "https://www.youtube.com/watch?v=S6_ktkTcZkM"
 }
