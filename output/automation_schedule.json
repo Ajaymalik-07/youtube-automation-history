@@ -1681,6 +1681,48 @@
       "url": "https://www.youtube.com/watch?v=LA7F7H2QDU4",
       "date_ist": "2026-11-30T03:33:32.876376+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Did Chanakya Feed Poison to Chandragupta Maurya? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=NN39JXKft5Y",
+      "date_ist": "2026-12-01T01:09:38.432365+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Forgotten Naval Empire That Conquered 1,000 Islands! #Shorts...",
+      "url": "https://www.youtube.com/watch?v=uy7olmoyP8I",
+      "date_ist": "2026-12-01T01:16:20.752949+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "How Shivaji Escaped Death Inside a Fruit Basket #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=u2UaO-pzzKs",
+      "date_ist": "2026-12-01T01:19:52.901643+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of untold wealth Mughal: The untold wealth of the...",
+      "url": "local://pending_quota_reset/final_short.mp4",
+      "date_ist": "2026-12-01T01:24:03.662549+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Chandraguptas Army 600000: Chandragupta's Army of 600,000 Men!...",
+      "url": "local://scheduled_queue/2026-12-02/short_5",
+      "date_ist": "2026-12-01T01:26:29.109303+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Lost Wealth Secret: The Forbidden Vault Inside India's Richest...",
+      "url": "local://scheduled_queue/2026-12-02/longform",
+      "date_ist": "2026-12-01T01:53:29.137360+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -1710,7 +1752,7 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-01",
+  "last_longform_date": "2026-12-02",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
@@ -2070,5 +2112,11 @@
   "last_short_pub_2026-12-01_22": true,
   "last_short_pub_2026-12-01_22_url": "https://www.youtube.com/watch?v=xb-Ie1khdjA",
   "last_longform_pub_2026-12-01": true,
-  "last_longform_pub_2026-12-01_url": "https://www.youtube.com/watch?v=LA7F7H2QDU4"
+  "last_longform_pub_2026-12-01_url": "https://www.youtube.com/watch?v=LA7F7H2QDU4",
+  "last_short_pub_2026-12-02_9": true,
+  "last_short_pub_2026-12-02_9_url": "https://www.youtube.com/watch?v=NN39JXKft5Y",
+  "last_short_pub_2026-12-02_12": true,
+  "last_short_pub_2026-12-02_12_url": "https://www.youtube.com/watch?v=uy7olmoyP8I",
+  "last_short_pub_2026-12-02_16": true,
+  "last_short_pub_2026-12-02_16_url": "https://www.youtube.com/watch?v=u2UaO-pzzKs"
 }
