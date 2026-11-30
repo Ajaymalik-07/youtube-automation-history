@@ -1723,6 +1723,27 @@
       "url": "local://scheduled_queue/2026-12-02/longform",
       "date_ist": "2026-12-01T01:53:29.137360+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Shivajis Secret Weapon: Shivaji\u2019s 1 Secret Weapon That Terrified...",
+      "url": "https://www.youtube.com/watch?v=_cT3EGdUTiI",
+      "date_ist": "2026-12-01T05:10:36.397249+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Chandraguptas Army 600000: Chandragupta's Army of 600,000 Men!...",
+      "url": "https://www.youtube.com/watch?v=TicQ1X2BvVQ",
+      "date_ist": "2026-12-01T05:10:47.033941+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Lost Wealth Secret: The Forbidden Vault Inside India's Richest...",
+      "url": "https://www.youtube.com/watch?v=yJs65zatTkc",
+      "date_ist": "2026-12-01T05:11:08.996633+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -1756,7 +1777,7 @@
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-01",
+  "last_longform_pub_date": "2026-12-02",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2118,5 +2139,11 @@
   "last_short_pub_2026-12-02_12": true,
   "last_short_pub_2026-12-02_12_url": "https://www.youtube.com/watch?v=uy7olmoyP8I",
   "last_short_pub_2026-12-02_16": true,
-  "last_short_pub_2026-12-02_16_url": "https://www.youtube.com/watch?v=u2UaO-pzzKs"
+  "last_short_pub_2026-12-02_16_url": "https://www.youtube.com/watch?v=u2UaO-pzzKs",
+  "last_short_pub_2026-12-02_19": true,
+  "last_short_pub_2026-12-02_19_url": "https://www.youtube.com/watch?v=_cT3EGdUTiI",
+  "last_short_pub_2026-12-02_22": true,
+  "last_short_pub_2026-12-02_22_url": "https://www.youtube.com/watch?v=TicQ1X2BvVQ",
+  "last_longform_pub_2026-12-02": true,
+  "last_longform_pub_2026-12-02_url": "https://www.youtube.com/watch?v=yJs65zatTkc"
 }
