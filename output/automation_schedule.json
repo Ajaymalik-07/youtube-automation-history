@@ -1870,6 +1870,48 @@
       "url": "https://www.youtube.com/watch?v=Nj9JzuIN9Xk",
       "date_ist": "2026-12-04T11:37:36.721173+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Nalanda Burned Months: Nalanda Burned For 3 Months! What Was...",
+      "url": "https://www.youtube.com/watch?v=laSElFYeI54",
+      "date_ist": "2026-12-05T01:00:31.667473+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The Deadly Curse Behind the Famous Koh-i-Noor...",
+      "url": "https://www.youtube.com/watch?v=wB5evh7RHlI",
+      "date_ist": "2026-12-05T01:06:35.333867+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "NASAs Baffling Secret: NASA\u2019s Baffling Secret Discovery on Ram...",
+      "url": "https://www.youtube.com/watch?v=zpb91sfeGQQ",
+      "date_ist": "2026-12-05T01:11:41.059707+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "\u0938\u092e\u0926\u0930 \u0926\u0935\u0930\u0915: \u0938\u092e\u0941\u0926\u094d\u0930 \u092e\u0947\u0902 \u0921\u0942\u092c\u0940 \u0926\u094d\u0935\u093e\u0930\u0915\u093e \u0915\u093e \u0938\u091a \u0915\u094d\u092f\u093e \u0939\u0948? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=_kSXFzVbjYs",
+      "date_ist": "2026-12-05T01:17:35.473708+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "\u0924\u0915\u0937\u0915: \u0924\u0915\u094d\u0937\u0915 \u0928\u093e\u0917 \u0915\u093e \u0916\u091c\u093e\u0928\u093e \u0906\u091c \u092d\u0940 \u0915\u0939\u093e\u0901 \u091b\u0941\u092a\u093e \u0939\u0941\u0906 \u0939\u0948? #Shorts #History",
+      "url": "local://pending_quota_reset/final_short.mp4",
+      "date_ist": "2026-12-05T01:22:13.199644+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Peoples Bronze Collapse: The Day Civilization Vanished: 1177 BC",
+      "url": "local://scheduled_queue/2026-12-06/longform",
+      "date_ist": "2026-12-05T01:56:51.456286+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -1899,7 +1941,7 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-05",
+  "last_longform_date": "2026-12-06",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
@@ -2307,5 +2349,13 @@
   "last_short_pub_2026-12-05_22": true,
   "last_short_pub_2026-12-05_22_url": "https://www.youtube.com/watch?v=NZ42dgAJENA",
   "last_longform_pub_2026-12-05": true,
-  "last_longform_pub_2026-12-05_url": "https://www.youtube.com/watch?v=Nj9JzuIN9Xk"
+  "last_longform_pub_2026-12-05_url": "https://www.youtube.com/watch?v=Nj9JzuIN9Xk",
+  "last_short_pub_2026-12-06_9": true,
+  "last_short_pub_2026-12-06_9_url": "https://www.youtube.com/watch?v=laSElFYeI54",
+  "last_short_pub_2026-12-06_12": true,
+  "last_short_pub_2026-12-06_12_url": "https://www.youtube.com/watch?v=wB5evh7RHlI",
+  "last_short_pub_2026-12-06_16": true,
+  "last_short_pub_2026-12-06_16_url": "https://www.youtube.com/watch?v=zpb91sfeGQQ",
+  "last_short_pub_2026-12-06_19": true,
+  "last_short_pub_2026-12-06_19_url": "https://www.youtube.com/watch?v=_kSXFzVbjYs"
 }
