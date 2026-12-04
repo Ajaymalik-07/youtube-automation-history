@@ -1828,6 +1828,48 @@
       "url": "https://www.youtube.com/watch?v=JYcRdV97zb8",
       "date_ist": "2026-12-03T10:08:38.495397+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "9000YearOld City Found: 9,000-Year-Old City Found Under India's...",
+      "url": "https://www.youtube.com/watch?v=nBnmlSgew6g",
+      "date_ist": "2026-12-04T10:46:11.734018+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The Mysterious Radiation Discovered in Mohenjo-Daro!...",
+      "url": "https://www.youtube.com/watch?v=oR4tv58iQJE",
+      "date_ist": "2026-12-04T10:51:35.039927+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "This 5000yearold skeleton: This 5,000-year-old skeleton rewrote...",
+      "url": "https://www.youtube.com/watch?v=VbLHH7Qss48",
+      "date_ist": "2026-12-04T10:56:57.639402+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "30000 People Vanish: Why Did 30,000 People Vanish Inside Rock...",
+      "url": "https://www.youtube.com/watch?v=-0RFdRO5e-A",
+      "date_ist": "2026-12-04T11:01:52.451358+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "This sunken city was hidden underwater for 3,000 years! #Shorts...",
+      "url": "https://www.youtube.com/watch?v=NZ42dgAJENA",
+      "date_ist": "2026-12-04T11:05:33.500120+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Madol Lost Ocean: The Impossible Ancient City Floating in the...",
+      "url": "https://www.youtube.com/watch?v=Nj9JzuIN9Xk",
+      "date_ist": "2026-12-04T11:37:36.721173+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -1857,11 +1899,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-04",
+  "last_longform_date": "2026-12-05",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-04",
+  "last_longform_pub_date": "2026-12-05",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2253,5 +2295,17 @@
   "last_short_pub_2026-12-04_22": true,
   "last_short_pub_2026-12-04_22_url": "https://www.youtube.com/watch?v=AOO879dYGwI",
   "last_longform_pub_2026-12-04": true,
-  "last_longform_pub_2026-12-04_url": "https://www.youtube.com/watch?v=JYcRdV97zb8"
+  "last_longform_pub_2026-12-04_url": "https://www.youtube.com/watch?v=JYcRdV97zb8",
+  "last_short_pub_2026-12-05_9": true,
+  "last_short_pub_2026-12-05_9_url": "https://www.youtube.com/watch?v=nBnmlSgew6g",
+  "last_short_pub_2026-12-05_12": true,
+  "last_short_pub_2026-12-05_12_url": "https://www.youtube.com/watch?v=oR4tv58iQJE",
+  "last_short_pub_2026-12-05_16": true,
+  "last_short_pub_2026-12-05_16_url": "https://www.youtube.com/watch?v=VbLHH7Qss48",
+  "last_short_pub_2026-12-05_19": true,
+  "last_short_pub_2026-12-05_19_url": "https://www.youtube.com/watch?v=-0RFdRO5e-A",
+  "last_short_pub_2026-12-05_22": true,
+  "last_short_pub_2026-12-05_22_url": "https://www.youtube.com/watch?v=NZ42dgAJENA",
+  "last_longform_pub_2026-12-05": true,
+  "last_longform_pub_2026-12-05_url": "https://www.youtube.com/watch?v=Nj9JzuIN9Xk"
 }
