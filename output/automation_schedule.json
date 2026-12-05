@@ -1933,6 +1933,20 @@
       "url": "local://pending_quota_reset/final_short.mp4",
       "date_ist": "2026-12-05T06:04:12.755534+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Archaeologists Found Proof of a 7,000-Year War? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=XxvL_sMABtQ",
+      "date_ist": "2026-12-05T14:15:32.146808+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Peoples Bronze Collapse: The Day Civilization Vanished: 1177 BC",
+      "url": "https://www.youtube.com/watch?v=1pz2xQTvVXs",
+      "date_ist": "2026-12-05T14:15:48.447981+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -1966,7 +1980,7 @@
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-05",
+  "last_longform_pub_date": "2026-12-06",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2378,5 +2392,9 @@
   "last_short_pub_2026-12-06_16": true,
   "last_short_pub_2026-12-06_16_url": "https://www.youtube.com/watch?v=zpb91sfeGQQ",
   "last_short_pub_2026-12-06_19": true,
-  "last_short_pub_2026-12-06_19_url": "https://www.youtube.com/watch?v=_kSXFzVbjYs"
+  "last_short_pub_2026-12-06_19_url": "https://www.youtube.com/watch?v=_kSXFzVbjYs",
+  "last_short_pub_2026-12-06_22": true,
+  "last_short_pub_2026-12-06_22_url": "https://www.youtube.com/watch?v=XxvL_sMABtQ",
+  "last_longform_pub_2026-12-06": true,
+  "last_longform_pub_2026-12-06_url": "https://www.youtube.com/watch?v=1pz2xQTvVXs"
 }
