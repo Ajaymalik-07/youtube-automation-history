@@ -1947,6 +1947,48 @@
       "url": "https://www.youtube.com/watch?v=1pz2xQTvVXs",
       "date_ist": "2026-12-05T14:15:48.447981+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The Lost River That Built India's First Cities!...",
+      "url": "https://www.youtube.com/watch?v=Cz78u8YUh6U",
+      "date_ist": "2026-12-06T00:28:10.160351+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Mesopotamias Rivers Erase: Why Did Mesopotamia's Rivers Erase...",
+      "url": "https://www.youtube.com/watch?v=surc8dw702Y",
+      "date_ist": "2026-12-06T00:31:08.393470+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Mesopotamias Impossible Water: Mesopotamia\u2019s Impossible Water...",
+      "url": "https://www.youtube.com/watch?v=iOAS2PJpqzk",
+      "date_ist": "2026-12-06T00:33:43.738639+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Cities Kings Indus: Cities With No Kings: The Indus...",
+      "url": "https://www.youtube.com/watch?v=BsX4hMST3h0",
+      "date_ist": "2026-12-06T00:37:09.238558+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Secrets Ancient River: Secrets of Ancient River Superhighways!...",
+      "url": "https://www.youtube.com/watch?v=RhsbM52sJWE",
+      "date_ist": "2026-12-06T00:39:48.050869+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Saraswati River CollapseMigration: \u0935\u0939 \u092d\u0942\u0924\u093f\u092f\u093e \u0928\u0926\u0940...",
+      "url": "https://www.youtube.com/watch?v=UVhhybGLTN4",
+      "date_ist": "2026-12-06T01:05:10.927658+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -1976,11 +2018,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-06",
+  "last_longform_date": "2026-12-07",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-06",
+  "last_longform_pub_date": "2026-12-07",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2396,5 +2438,17 @@
   "last_short_pub_2026-12-06_22": true,
   "last_short_pub_2026-12-06_22_url": "https://www.youtube.com/watch?v=XxvL_sMABtQ",
   "last_longform_pub_2026-12-06": true,
-  "last_longform_pub_2026-12-06_url": "https://www.youtube.com/watch?v=1pz2xQTvVXs"
+  "last_longform_pub_2026-12-06_url": "https://www.youtube.com/watch?v=1pz2xQTvVXs",
+  "last_short_pub_2026-12-07_9": true,
+  "last_short_pub_2026-12-07_9_url": "https://www.youtube.com/watch?v=Cz78u8YUh6U",
+  "last_short_pub_2026-12-07_12": true,
+  "last_short_pub_2026-12-07_12_url": "https://www.youtube.com/watch?v=surc8dw702Y",
+  "last_short_pub_2026-12-07_16": true,
+  "last_short_pub_2026-12-07_16_url": "https://www.youtube.com/watch?v=iOAS2PJpqzk",
+  "last_short_pub_2026-12-07_19": true,
+  "last_short_pub_2026-12-07_19_url": "https://www.youtube.com/watch?v=BsX4hMST3h0",
+  "last_short_pub_2026-12-07_22": true,
+  "last_short_pub_2026-12-07_22_url": "https://www.youtube.com/watch?v=RhsbM52sJWE",
+  "last_longform_pub_2026-12-07": true,
+  "last_longform_pub_2026-12-07_url": "https://www.youtube.com/watch?v=UVhhybGLTN4"
 }
