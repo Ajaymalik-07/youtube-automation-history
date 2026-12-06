@@ -1989,6 +1989,48 @@
       "url": "https://www.youtube.com/watch?v=UVhhybGLTN4",
       "date_ist": "2026-12-06T01:05:10.927658+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "villages vanished night: Why 83 villages vanished in ONE night...",
+      "url": "https://www.youtube.com/watch?v=o5dimZQG_sc",
+      "date_ist": "2026-12-07T00:39:56.018135+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "An entire village vanished in one night. Why? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=981_AWkutmI",
+      "date_ist": "2026-12-07T00:45:27.708930+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The cursed fort where nobody leaves alive! #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=rgl74bGd-Ls",
+      "date_ist": "2026-12-07T00:49:00.586920+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Unsolved Mysteries Indias: Unsolved Mysteries of...",
+      "url": "https://www.youtube.com/watch?v=rkHZ8tNFRLY",
+      "date_ist": "2026-12-07T00:52:23.485486+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why do tourists flee this cursed 13th-century fort? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=pMGg-nHE-lY",
+      "date_ist": "2026-12-07T00:55:57.413177+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Cursed Fort Bhangarh: The Forbidden Ruins Where...",
+      "url": "https://www.youtube.com/watch?v=oVP45O8SyiU",
+      "date_ist": "2026-12-07T01:26:41.234829+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2018,11 +2060,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-07",
+  "last_longform_date": "2026-12-08",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-07",
+  "last_longform_pub_date": "2026-12-08",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2450,5 +2492,17 @@
   "last_short_pub_2026-12-07_22": true,
   "last_short_pub_2026-12-07_22_url": "https://www.youtube.com/watch?v=RhsbM52sJWE",
   "last_longform_pub_2026-12-07": true,
-  "last_longform_pub_2026-12-07_url": "https://www.youtube.com/watch?v=UVhhybGLTN4"
+  "last_longform_pub_2026-12-07_url": "https://www.youtube.com/watch?v=UVhhybGLTN4",
+  "last_short_pub_2026-12-08_9": true,
+  "last_short_pub_2026-12-08_9_url": "https://www.youtube.com/watch?v=o5dimZQG_sc",
+  "last_short_pub_2026-12-08_12": true,
+  "last_short_pub_2026-12-08_12_url": "https://www.youtube.com/watch?v=981_AWkutmI",
+  "last_short_pub_2026-12-08_16": true,
+  "last_short_pub_2026-12-08_16_url": "https://www.youtube.com/watch?v=rgl74bGd-Ls",
+  "last_short_pub_2026-12-08_19": true,
+  "last_short_pub_2026-12-08_19_url": "https://www.youtube.com/watch?v=rkHZ8tNFRLY",
+  "last_short_pub_2026-12-08_22": true,
+  "last_short_pub_2026-12-08_22_url": "https://www.youtube.com/watch?v=pMGg-nHE-lY",
+  "last_longform_pub_2026-12-08": true,
+  "last_longform_pub_2026-12-08_url": "https://www.youtube.com/watch?v=oVP45O8SyiU"
 }
