@@ -2031,6 +2031,48 @@
       "url": "https://www.youtube.com/watch?v=oVP45O8SyiU",
       "date_ist": "2026-12-07T01:26:41.234829+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Chanakya Secretly Poisoned Chandragupta Maurya! #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=G_qBroYH6i8",
+      "date_ist": "2026-12-08T01:39:26.699541+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Shivaji Defeated 20000: How Shivaji Defeated 20,000 Soldiers in...",
+      "url": "https://www.youtube.com/watch?v=2hHuJF12MVg",
+      "date_ist": "2026-12-08T01:46:26.925988+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Shivaji Defeated Giant: How Shivaji Defeated a Giant With Secret...",
+      "url": "https://www.youtube.com/watch?v=pUqigX7hAGs",
+      "date_ist": "2026-12-08T01:50:56.992010+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Shivaji Used Hidden: How Shivaji Used 2 Hidden Claws to Kill a...",
+      "url": "https://www.youtube.com/watch?v=jmXe2T6LsZo",
+      "date_ist": "2026-12-08T01:56:48.723731+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "1600YearOld Indian Pillar: The 1,600-Year-Old Indian Pillar That...",
+      "url": "https://www.youtube.com/watch?v=5hns2fwn6og",
+      "date_ist": "2026-12-08T02:02:10.756606+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Ashokas Hell Hidden: The Dark Secret of History's Most Peaceful...",
+      "url": "https://www.youtube.com/watch?v=csEkVJKyeUk",
+      "date_ist": "2026-12-08T02:47:38.982302+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2060,11 +2102,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-08",
+  "last_longform_date": "2026-12-09",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-08",
+  "last_longform_pub_date": "2026-12-09",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2504,5 +2546,17 @@
   "last_short_pub_2026-12-08_22": true,
   "last_short_pub_2026-12-08_22_url": "https://www.youtube.com/watch?v=pMGg-nHE-lY",
   "last_longform_pub_2026-12-08": true,
-  "last_longform_pub_2026-12-08_url": "https://www.youtube.com/watch?v=oVP45O8SyiU"
+  "last_longform_pub_2026-12-08_url": "https://www.youtube.com/watch?v=oVP45O8SyiU",
+  "last_short_pub_2026-12-09_9": true,
+  "last_short_pub_2026-12-09_9_url": "https://www.youtube.com/watch?v=G_qBroYH6i8",
+  "last_short_pub_2026-12-09_12": true,
+  "last_short_pub_2026-12-09_12_url": "https://www.youtube.com/watch?v=2hHuJF12MVg",
+  "last_short_pub_2026-12-09_16": true,
+  "last_short_pub_2026-12-09_16_url": "https://www.youtube.com/watch?v=pUqigX7hAGs",
+  "last_short_pub_2026-12-09_19": true,
+  "last_short_pub_2026-12-09_19_url": "https://www.youtube.com/watch?v=jmXe2T6LsZo",
+  "last_short_pub_2026-12-09_22": true,
+  "last_short_pub_2026-12-09_22_url": "https://www.youtube.com/watch?v=5hns2fwn6og",
+  "last_longform_pub_2026-12-09": true,
+  "last_longform_pub_2026-12-09_url": "https://www.youtube.com/watch?v=csEkVJKyeUk"
 }
