@@ -2157,6 +2157,48 @@
       "url": "https://www.youtube.com/watch?v=jqCqw85CYnI",
       "date_ist": "2026-12-10T03:47:14.742688+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Krishnas Golden City: Why Did Krishna's Golden City Dwarka Really...",
+      "url": "https://www.youtube.com/watch?v=zwkpqipMWFE",
+      "date_ist": "2026-12-11T00:21:50.030014+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Indias 9000yearold city: Why did India's 9,000-year-old city...",
+      "url": "https://www.youtube.com/watch?v=9LUB0GLoYgU",
+      "date_ist": "2026-12-11T00:45:32.516307+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "9000 \u0930\u0939\u0938\u092f: \u0930\u0947\u0924 \u092e\u0947\u0902 \u0926\u092b\u0928\u093e 9000 \u0938\u093e\u0932 \u092a\u0941\u0930\u093e\u0928\u093e \u0930\u0939\u0938\u094d\u092f! #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=-Va0XwUjNl4",
+      "date_ist": "2026-12-11T00:49:28.812566+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "\u0930\u0916\u0917\u0922 \u0907\u0924\u0939\u0938: \u0930\u093e\u0916\u0940\u0917\u0922\u093c\u0940 \u0915\u0947 \u0907\u0928 \u0915\u0902\u0915\u093e\u0932\u094b\u0902 \u0928\u0947 \u0915\u094d\u092f\u093e \u0907\u0924\u093f\u0939\u093e\u0938 \u092c\u0926\u0932 \u0926\u093f\u092f\u093e? #Shorts...",
+      "url": "https://www.youtube.com/watch?v=7tpdZmSy50g",
+      "date_ist": "2026-12-11T00:53:36.181375+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "\u0907\u0924\u0939\u0938 \u0938\u092d\u092f\u0924: \u0915\u094d\u092f\u093e \u0907\u0924\u093f\u0939\u093e\u0938 \u0938\u0947 \u092e\u093f\u091f\u093e \u0926\u0940 \u0917\u0908 \u092f\u0939 \u0938\u092d\u094d\u092f\u0924\u093e? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=0kVpVu9erEE",
+      "date_ist": "2026-12-11T00:56:47.952878+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Subterranean City Derinkuyu: The 18-Story Underground City They...",
+      "url": "https://www.youtube.com/watch?v=GfkHV_aQTYU",
+      "date_ist": "2026-12-11T01:21:22.430122+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2186,11 +2228,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-11",
+  "last_longform_date": "2026-12-12",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-11",
+  "last_longform_pub_date": "2026-12-12",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2666,5 +2708,17 @@
   "last_short_pub_2026-12-11_22": true,
   "last_short_pub_2026-12-11_22_url": "https://www.youtube.com/watch?v=Yhmaj0lUEX4",
   "last_longform_pub_2026-12-11": true,
-  "last_longform_pub_2026-12-11_url": "https://www.youtube.com/watch?v=jqCqw85CYnI"
+  "last_longform_pub_2026-12-11_url": "https://www.youtube.com/watch?v=jqCqw85CYnI",
+  "last_short_pub_2026-12-12_9": true,
+  "last_short_pub_2026-12-12_9_url": "https://www.youtube.com/watch?v=zwkpqipMWFE",
+  "last_short_pub_2026-12-12_12": true,
+  "last_short_pub_2026-12-12_12_url": "https://www.youtube.com/watch?v=9LUB0GLoYgU",
+  "last_short_pub_2026-12-12_16": true,
+  "last_short_pub_2026-12-12_16_url": "https://www.youtube.com/watch?v=-Va0XwUjNl4",
+  "last_short_pub_2026-12-12_19": true,
+  "last_short_pub_2026-12-12_19_url": "https://www.youtube.com/watch?v=7tpdZmSy50g",
+  "last_short_pub_2026-12-12_22": true,
+  "last_short_pub_2026-12-12_22_url": "https://www.youtube.com/watch?v=0kVpVu9erEE",
+  "last_longform_pub_2026-12-12": true,
+  "last_longform_pub_2026-12-12_url": "https://www.youtube.com/watch?v=GfkHV_aQTYU"
 }
