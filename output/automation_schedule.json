@@ -2241,6 +2241,48 @@
       "url": "https://www.youtube.com/watch?v=OSzNWfU1nMc",
       "date_ist": "2026-12-12T02:26:51.068261+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Did Harappan Cities Have Better Plumbing Than Rome? #Shorts...",
+      "url": "https://www.youtube.com/watch?v=1GEbwpTHIb4",
+      "date_ist": "2026-12-13T00:22:20.803119+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "4000YearOld Plumbing Outsmarted: How 4,000-Year-Old Plumbing...",
+      "url": "https://www.youtube.com/watch?v=dCN0swAZXyw",
+      "date_ist": "2026-12-13T00:25:59.776785+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Hidden Water Machine That Built Ancient Egypt! #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=UNSTRRegBis",
+      "date_ist": "2026-12-13T00:28:53.030334+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The ancient water trick that destroyed Mesopotamia!...",
+      "url": "https://www.youtube.com/watch?v=tXnJ9as49OU",
+      "date_ist": "2026-12-13T00:32:05.014870+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Chinas Yellow River: Why China\u2019s Yellow River Killed 4 Million...",
+      "url": "local://pending_quota_reset/final_short.mp4",
+      "date_ist": "2026-12-13T00:34:43.462487+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Disappearance Vedic Sarasvati: The Lost River That...",
+      "url": "local://scheduled_queue/2026-12-14/longform",
+      "date_ist": "2026-12-13T00:56:40.541797+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2270,7 +2312,7 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-13",
+  "last_longform_date": "2026-12-14",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
@@ -2774,5 +2816,13 @@
   "last_short_pub_2026-12-13_22": true,
   "last_short_pub_2026-12-13_22_url": "https://www.youtube.com/watch?v=us-K6Lgn0JM",
   "last_longform_pub_2026-12-13": true,
-  "last_longform_pub_2026-12-13_url": "https://www.youtube.com/watch?v=OSzNWfU1nMc"
+  "last_longform_pub_2026-12-13_url": "https://www.youtube.com/watch?v=OSzNWfU1nMc",
+  "last_short_pub_2026-12-14_9": true,
+  "last_short_pub_2026-12-14_9_url": "https://www.youtube.com/watch?v=1GEbwpTHIb4",
+  "last_short_pub_2026-12-14_12": true,
+  "last_short_pub_2026-12-14_12_url": "https://www.youtube.com/watch?v=dCN0swAZXyw",
+  "last_short_pub_2026-12-14_16": true,
+  "last_short_pub_2026-12-14_16_url": "https://www.youtube.com/watch?v=UNSTRRegBis",
+  "last_short_pub_2026-12-14_19": true,
+  "last_short_pub_2026-12-14_19_url": "https://www.youtube.com/watch?v=tXnJ9as49OU"
 }
