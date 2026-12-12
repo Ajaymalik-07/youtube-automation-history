@@ -2283,6 +2283,20 @@
       "url": "local://scheduled_queue/2026-12-14/longform",
       "date_ist": "2026-12-13T00:56:40.541797+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Scientists Found MegaCities: Scientists Found Mega-Cities Hidden...",
+      "url": "https://www.youtube.com/watch?v=zjdztqSovO8",
+      "date_ist": "2026-12-13T01:59:12.457731+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Disappearance Vedic Sarasvati: The Lost River That...",
+      "url": "https://www.youtube.com/watch?v=ljnQE6LE_c0",
+      "date_ist": "2026-12-13T01:59:39.859422+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2316,7 +2330,7 @@
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-13",
+  "last_longform_pub_date": "2026-12-14",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2824,5 +2838,9 @@
   "last_short_pub_2026-12-14_16": true,
   "last_short_pub_2026-12-14_16_url": "https://www.youtube.com/watch?v=UNSTRRegBis",
   "last_short_pub_2026-12-14_19": true,
-  "last_short_pub_2026-12-14_19_url": "https://www.youtube.com/watch?v=tXnJ9as49OU"
+  "last_short_pub_2026-12-14_19_url": "https://www.youtube.com/watch?v=tXnJ9as49OU",
+  "last_short_pub_2026-12-14_22": true,
+  "last_short_pub_2026-12-14_22_url": "https://www.youtube.com/watch?v=zjdztqSovO8",
+  "last_longform_pub_2026-12-14": true,
+  "last_longform_pub_2026-12-14_url": "https://www.youtube.com/watch?v=ljnQE6LE_c0"
 }
