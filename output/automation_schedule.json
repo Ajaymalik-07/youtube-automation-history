@@ -2339,6 +2339,48 @@
       "url": "https://www.youtube.com/watch?v=rFxqL-l__ng",
       "date_ist": "2026-12-14T04:26:41.788153+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Chanakya Poison Indias: Why Did Chanakya Poison India\u2019s First...",
+      "url": "https://www.youtube.com/watch?v=6RB6R2_FqSs",
+      "date_ist": "2026-12-15T01:31:46.344849+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Indian King Conquered: The Indian King Who Conquered 5 Nations By...",
+      "url": "https://www.youtube.com/watch?v=iZ0atVt647Y",
+      "date_ist": "2026-12-15T01:37:23.318043+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Did The Chola Dynasty Build Asia's Deadliest Navy? #Shorts...",
+      "url": "https://www.youtube.com/watch?v=EABx5cXqrbs",
+      "date_ist": "2026-12-15T01:42:45.998801+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Meet Indian Emperor: Meet the Indian Emperor Who Never Lost a...",
+      "url": "https://www.youtube.com/watch?v=ZIFkkHjRlMQ",
+      "date_ist": "2026-12-15T01:46:41.872252+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of cursed wealth Gupta: The cursed wealth of the Gupta...",
+      "url": "local://pending_quota_reset/final_short.mp4",
+      "date_ist": "2026-12-15T01:50:17.731971+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Tragic Disappearance Khmer: Why the Mightiest Empire on Earth...",
+      "url": "local://scheduled_queue/2026-12-16/longform",
+      "date_ist": "2026-12-15T02:17:34.026984+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2368,7 +2410,7 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-15",
+  "last_longform_date": "2026-12-16",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
@@ -2896,5 +2938,13 @@
   "last_short_pub_2026-12-15_22": true,
   "last_short_pub_2026-12-15_22_url": "https://www.youtube.com/watch?v=EtOvU5q_f3c",
   "last_longform_pub_2026-12-15": true,
-  "last_longform_pub_2026-12-15_url": "https://www.youtube.com/watch?v=rFxqL-l__ng"
+  "last_longform_pub_2026-12-15_url": "https://www.youtube.com/watch?v=rFxqL-l__ng",
+  "last_short_pub_2026-12-16_9": true,
+  "last_short_pub_2026-12-16_9_url": "https://www.youtube.com/watch?v=6RB6R2_FqSs",
+  "last_short_pub_2026-12-16_12": true,
+  "last_short_pub_2026-12-16_12_url": "https://www.youtube.com/watch?v=iZ0atVt647Y",
+  "last_short_pub_2026-12-16_16": true,
+  "last_short_pub_2026-12-16_16_url": "https://www.youtube.com/watch?v=EABx5cXqrbs",
+  "last_short_pub_2026-12-16_19": true,
+  "last_short_pub_2026-12-16_19_url": "https://www.youtube.com/watch?v=ZIFkkHjRlMQ"
 }
