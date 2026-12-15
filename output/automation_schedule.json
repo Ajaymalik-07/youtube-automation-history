@@ -2381,6 +2381,20 @@
       "url": "local://scheduled_queue/2026-12-16/longform",
       "date_ist": "2026-12-15T02:17:34.026984+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "1500YearOld Indian Pillar: The 1500-Year-Old Indian Pillar Science...",
+      "url": "https://www.youtube.com/watch?v=Z4ZB5bYZ2lk",
+      "date_ist": "2026-12-15T07:58:40.417260+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Tragic Disappearance Khmer: Why the Mightiest Empire on Earth...",
+      "url": "https://www.youtube.com/watch?v=LBepTwkqXW4",
+      "date_ist": "2026-12-15T07:59:01.414155+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2414,7 +2428,7 @@
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-15",
+  "last_longform_pub_date": "2026-12-16",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2946,5 +2960,9 @@
   "last_short_pub_2026-12-16_16": true,
   "last_short_pub_2026-12-16_16_url": "https://www.youtube.com/watch?v=EABx5cXqrbs",
   "last_short_pub_2026-12-16_19": true,
-  "last_short_pub_2026-12-16_19_url": "https://www.youtube.com/watch?v=ZIFkkHjRlMQ"
+  "last_short_pub_2026-12-16_19_url": "https://www.youtube.com/watch?v=ZIFkkHjRlMQ",
+  "last_short_pub_2026-12-16_22": true,
+  "last_short_pub_2026-12-16_22_url": "https://www.youtube.com/watch?v=Z4ZB5bYZ2lk",
+  "last_longform_pub_2026-12-16": true,
+  "last_longform_pub_2026-12-16_url": "https://www.youtube.com/watch?v=LBepTwkqXW4"
 }
