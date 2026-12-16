@@ -2395,6 +2395,48 @@
       "url": "https://www.youtube.com/watch?v=LBepTwkqXW4",
       "date_ist": "2026-12-15T07:59:01.414155+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "400000 Tons Rock: 400,000 Tons of Rock Vanished: Kailash Temple...",
+      "url": "https://www.youtube.com/watch?v=fduVQcnE1g8",
+      "date_ist": "2026-12-16T05:17:23.626758+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "This 1600YearOld Iron: Why Has This 1,600-Year-Old Iron Pillar...",
+      "url": "https://www.youtube.com/watch?v=QkHaSNxPCpc",
+      "date_ist": "2026-12-16T05:22:37.351030+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "4000YearOld Ancient Script: The 4,000-Year-Old Ancient Script No...",
+      "url": "https://www.youtube.com/watch?v=dU_hTK-gbIo",
+      "date_ist": "2026-12-16T05:26:44.467808+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Decoding Scripts Read: Decoding the Scripts No One...",
+      "url": "https://www.youtube.com/watch?v=Csyh2RQFWwg",
+      "date_ist": "2026-12-16T05:32:31.328194+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Baffling Monoliths Were: Baffling Monoliths: How Were They Moved?...",
+      "url": "https://www.youtube.com/watch?v=hMzVSSAoMwA",
+      "date_ist": "2026-12-16T05:36:55.764531+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Peoples Collapse Bronze: The Mysterious Apocalypse...",
+      "url": "https://www.youtube.com/watch?v=Z8P8NCQu_Ao",
+      "date_ist": "2026-12-16T06:11:46.387512+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2424,11 +2466,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-16",
+  "last_longform_date": "2026-12-17",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-16",
+  "last_longform_pub_date": "2026-12-17",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -2964,5 +3006,17 @@
   "last_short_pub_2026-12-16_22": true,
   "last_short_pub_2026-12-16_22_url": "https://www.youtube.com/watch?v=Z4ZB5bYZ2lk",
   "last_longform_pub_2026-12-16": true,
-  "last_longform_pub_2026-12-16_url": "https://www.youtube.com/watch?v=LBepTwkqXW4"
+  "last_longform_pub_2026-12-16_url": "https://www.youtube.com/watch?v=LBepTwkqXW4",
+  "last_short_pub_2026-12-17_9": true,
+  "last_short_pub_2026-12-17_9_url": "https://www.youtube.com/watch?v=fduVQcnE1g8",
+  "last_short_pub_2026-12-17_12": true,
+  "last_short_pub_2026-12-17_12_url": "https://www.youtube.com/watch?v=QkHaSNxPCpc",
+  "last_short_pub_2026-12-17_16": true,
+  "last_short_pub_2026-12-17_16_url": "https://www.youtube.com/watch?v=dU_hTK-gbIo",
+  "last_short_pub_2026-12-17_19": true,
+  "last_short_pub_2026-12-17_19_url": "https://www.youtube.com/watch?v=Csyh2RQFWwg",
+  "last_short_pub_2026-12-17_22": true,
+  "last_short_pub_2026-12-17_22_url": "https://www.youtube.com/watch?v=hMzVSSAoMwA",
+  "last_longform_pub_2026-12-17": true,
+  "last_longform_pub_2026-12-17_url": "https://www.youtube.com/watch?v=Z8P8NCQu_Ao"
 }
