@@ -2479,6 +2479,48 @@
       "url": "https://www.youtube.com/watch?v=IsrargsLXRA",
       "date_ist": "2026-12-17T02:12:33.269830+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Krishnas Underwater City: Why Krishna\u2019s Underwater City Dwarka...",
+      "url": "https://www.youtube.com/watch?v=uckDGvJ_E-0",
+      "date_ist": "2026-12-18T00:08:15.096376+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why MohenjoDaro Wiped Ancient: Was Mohenjo-Daro Wiped Out By Ancient",
+      "url": "https://www.youtube.com/watch?v=X4pqFBQQxEw",
+      "date_ist": "2026-12-18T00:13:35.868356+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Petra Still Buried: Why 85% of Petra Is Still Buried Underground?...",
+      "url": "https://www.youtube.com/watch?v=4sUeXpQcO2k",
+      "date_ist": "2026-12-18T00:19:46.722544+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "5000Year Found Here: 5,000-Year DNA Found Here Changed Human...",
+      "url": "https://www.youtube.com/watch?v=vCm8P3myiCY",
+      "date_ist": "2026-12-18T00:24:50.121979+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The Underwater City That Predates Ancient Egypt!...",
+      "url": "local://pending_quota_reset/final_short.mp4",
+      "date_ist": "2026-12-18T00:30:37.114890+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Underwater Ruins Ancient: The 9,000-Year-Old City Hidden Beneath...",
+      "url": "local://scheduled_queue/2026-12-19/longform",
+      "date_ist": "2026-12-18T01:01:54.318521+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2508,7 +2550,7 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-18",
+  "last_longform_date": "2026-12-19",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
@@ -3072,5 +3114,13 @@
   "last_short_pub_2026-12-18_22": true,
   "last_short_pub_2026-12-18_22_url": "https://www.youtube.com/watch?v=eQ7R7VhvZ0g",
   "last_longform_pub_2026-12-18": true,
-  "last_longform_pub_2026-12-18_url": "https://www.youtube.com/watch?v=IsrargsLXRA"
+  "last_longform_pub_2026-12-18_url": "https://www.youtube.com/watch?v=IsrargsLXRA",
+  "last_short_pub_2026-12-19_9": true,
+  "last_short_pub_2026-12-19_9_url": "https://www.youtube.com/watch?v=uckDGvJ_E-0",
+  "last_short_pub_2026-12-19_12": true,
+  "last_short_pub_2026-12-19_12_url": "https://www.youtube.com/watch?v=X4pqFBQQxEw",
+  "last_short_pub_2026-12-19_16": true,
+  "last_short_pub_2026-12-19_16_url": "https://www.youtube.com/watch?v=4sUeXpQcO2k",
+  "last_short_pub_2026-12-19_19": true,
+  "last_short_pub_2026-12-19_19_url": "https://www.youtube.com/watch?v=vCm8P3myiCY"
 }
