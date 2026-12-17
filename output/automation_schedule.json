@@ -2521,6 +2521,20 @@
       "url": "local://scheduled_queue/2026-12-19/longform",
       "date_ist": "2026-12-18T01:01:54.318521+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of This Sinful Sunken City Was Las Vegas of Ancient...",
+      "url": "https://www.youtube.com/watch?v=Qc6Pup4BECA",
+      "date_ist": "2026-12-18T02:16:32.140532+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Underwater Ruins Ancient: The 9,000-Year-Old City Hidden Beneath...",
+      "url": "https://www.youtube.com/watch?v=M3txV4jaUrk",
+      "date_ist": "2026-12-18T02:16:52.534588+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2554,7 +2568,7 @@
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-18",
+  "last_longform_pub_date": "2026-12-19",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3122,5 +3136,9 @@
   "last_short_pub_2026-12-19_16": true,
   "last_short_pub_2026-12-19_16_url": "https://www.youtube.com/watch?v=4sUeXpQcO2k",
   "last_short_pub_2026-12-19_19": true,
-  "last_short_pub_2026-12-19_19_url": "https://www.youtube.com/watch?v=vCm8P3myiCY"
+  "last_short_pub_2026-12-19_19_url": "https://www.youtube.com/watch?v=vCm8P3myiCY",
+  "last_short_pub_2026-12-19_22": true,
+  "last_short_pub_2026-12-19_22_url": "https://www.youtube.com/watch?v=Qc6Pup4BECA",
+  "last_longform_pub_2026-12-19": true,
+  "last_longform_pub_2026-12-19_url": "https://www.youtube.com/watch?v=M3txV4jaUrk"
 }
