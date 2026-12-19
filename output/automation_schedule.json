@@ -2577,6 +2577,48 @@
       "url": "https://www.youtube.com/watch?v=ZnuVoQ84mu4",
       "date_ist": "2026-12-19T01:57:16.807201+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "4500YearOld Plumbing Still: 4,500-Year-Old Plumbing We Still Can't...",
+      "url": "https://www.youtube.com/watch?v=0r_KsAKihAM",
+      "date_ist": "2026-12-20T01:04:54.605802+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Ancient Egyptians redirected the Nile just to build...",
+      "url": "https://www.youtube.com/watch?v=srs6FSmqMaM",
+      "date_ist": "2026-12-20T01:15:39.724713+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "How an Ancient River Built the Pyramids? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=MxJB11F_i40",
+      "date_ist": "2026-12-20T01:23:34.683272+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "This Ancient River Wiped Out 10 Million People! #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=LuAmf_QJxsM",
+      "date_ist": "2026-12-20T01:30:25.330395+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Hides Beneath Amazon: What Hides Beneath the Amazon Rainforest?...",
+      "url": "https://www.youtube.com/watch?v=yirt79Nm-i8",
+      "date_ist": "2026-12-20T01:33:56.969948+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Saraswati River Shift: \u0935\u0939 \u092d\u0942\u0924\u093f\u092f\u093e \u0928\u0926\u0940 \u091c\u093f\u0938\u0928\u0947 \u090f\u0915 \u092e\u0939\u093e\u0928 \u0938\u093e\u092e\u094d\u0930\u093e\u091c\u094d\u092f \u0915\u094b...",
+      "url": "https://www.youtube.com/watch?v=c7xtCyD9_JM",
+      "date_ist": "2026-12-20T02:10:50.632283+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2606,11 +2648,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-20",
+  "last_longform_date": "2026-12-21",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-20",
+  "last_longform_pub_date": "2026-12-21",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3194,5 +3236,17 @@
   "last_short_pub_2026-12-20_22": true,
   "last_short_pub_2026-12-20_22_url": "https://www.youtube.com/watch?v=RUT0fB8f91A",
   "last_longform_pub_2026-12-20": true,
-  "last_longform_pub_2026-12-20_url": "https://www.youtube.com/watch?v=ZnuVoQ84mu4"
+  "last_longform_pub_2026-12-20_url": "https://www.youtube.com/watch?v=ZnuVoQ84mu4",
+  "last_short_pub_2026-12-21_9": true,
+  "last_short_pub_2026-12-21_9_url": "https://www.youtube.com/watch?v=0r_KsAKihAM",
+  "last_short_pub_2026-12-21_12": true,
+  "last_short_pub_2026-12-21_12_url": "https://www.youtube.com/watch?v=srs6FSmqMaM",
+  "last_short_pub_2026-12-21_16": true,
+  "last_short_pub_2026-12-21_16_url": "https://www.youtube.com/watch?v=MxJB11F_i40",
+  "last_short_pub_2026-12-21_19": true,
+  "last_short_pub_2026-12-21_19_url": "https://www.youtube.com/watch?v=LuAmf_QJxsM",
+  "last_short_pub_2026-12-21_22": true,
+  "last_short_pub_2026-12-21_22_url": "https://www.youtube.com/watch?v=yirt79Nm-i8",
+  "last_longform_pub_2026-12-21": true,
+  "last_longform_pub_2026-12-21_url": "https://www.youtube.com/watch?v=c7xtCyD9_JM"
 }
