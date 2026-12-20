@@ -2654,6 +2654,13 @@
       "url": "https://www.youtube.com/watch?v=LIHi02onC3Q",
       "date_ist": "2026-12-21T02:10:39.654799+05:30",
       "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Dark History Bhangarh: Why India Banned Human Entry To This Ghost...",
+      "url": "https://www.youtube.com/watch?v=dLSP-ACyhKE",
+      "date_ist": "2026-12-21T04:08:38.714647+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2683,11 +2690,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-21",
+  "last_longform_date": "2026-12-22",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-21",
+  "last_longform_pub_date": "2026-12-22",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3293,5 +3300,7 @@
   "last_short_pub_2026-12-22_19": true,
   "last_short_pub_2026-12-22_19_url": "https://www.youtube.com/watch?v=gxnT9WLkaUw",
   "last_short_pub_2026-12-22_22": true,
-  "last_short_pub_2026-12-22_22_url": "https://www.youtube.com/watch?v=LIHi02onC3Q"
+  "last_short_pub_2026-12-22_22_url": "https://www.youtube.com/watch?v=LIHi02onC3Q",
+  "last_longform_pub_2026-12-22": true,
+  "last_longform_pub_2026-12-22_url": "https://www.youtube.com/watch?v=dLSP-ACyhKE"
 }
