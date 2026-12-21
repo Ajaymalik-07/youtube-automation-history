@@ -2661,6 +2661,48 @@
       "url": "https://www.youtube.com/watch?v=dLSP-ACyhKE",
       "date_ist": "2026-12-21T04:08:38.714647+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Poisoned Queen Chanakya: The Poisoned Queen: How Chanakya Built an...",
+      "url": "https://www.youtube.com/watch?v=Oe5ZyXOcAEM",
+      "date_ist": "2026-12-22T00:07:16.262733+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Cholas Built Temples That Defy Physics #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=YJY3Avr6mbg",
+      "date_ist": "2026-12-22T00:12:38.388874+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Shivaji Maharajs Escape: Shivaji Maharaj's Escape...",
+      "url": "https://www.youtube.com/watch?v=3e8u8prvRck",
+      "date_ist": "2026-12-22T00:16:56.389576+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Ashoka Cried After Winning His Greatest War #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=PKR_bKIu0Vk",
+      "date_ist": "2026-12-22T00:21:18.365733+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of mystery Gupta Empires: The mystery of the Gupta...",
+      "url": "local://pending_quota_reset/final_short.mp4",
+      "date_ist": "2026-12-22T00:27:22.046518+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Secret Naval Blitzkrieg: The Forgotten Emperor Who Conquered the Ocean",
+      "url": "local://scheduled_queue/2026-12-23/longform",
+      "date_ist": "2026-12-22T01:10:52.056661+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2690,7 +2732,7 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-22",
+  "last_longform_date": "2026-12-23",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
@@ -3302,5 +3344,13 @@
   "last_short_pub_2026-12-22_22": true,
   "last_short_pub_2026-12-22_22_url": "https://www.youtube.com/watch?v=LIHi02onC3Q",
   "last_longform_pub_2026-12-22": true,
-  "last_longform_pub_2026-12-22_url": "https://www.youtube.com/watch?v=dLSP-ACyhKE"
+  "last_longform_pub_2026-12-22_url": "https://www.youtube.com/watch?v=dLSP-ACyhKE",
+  "last_short_pub_2026-12-23_9": true,
+  "last_short_pub_2026-12-23_9_url": "https://www.youtube.com/watch?v=Oe5ZyXOcAEM",
+  "last_short_pub_2026-12-23_12": true,
+  "last_short_pub_2026-12-23_12_url": "https://www.youtube.com/watch?v=YJY3Avr6mbg",
+  "last_short_pub_2026-12-23_16": true,
+  "last_short_pub_2026-12-23_16_url": "https://www.youtube.com/watch?v=3e8u8prvRck",
+  "last_short_pub_2026-12-23_19": true,
+  "last_short_pub_2026-12-23_19_url": "https://www.youtube.com/watch?v=PKR_bKIu0Vk"
 }
