@@ -2710,6 +2710,20 @@
       "url": "local://pending_quota_reset/final_short.mp4",
       "date_ist": "2026-12-22T01:28:29.410134+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Shivajis impossible escape: Shivaji's impossible escape from Agra!...",
+      "url": "https://www.youtube.com/watch?v=yjv9e-FGePE",
+      "date_ist": "2026-12-22T03:41:58.374004+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Secret Naval Blitzkrieg: The Forgotten Emperor Who Conquered the Ocean",
+      "url": "https://www.youtube.com/watch?v=q1ccgpY-pnQ",
+      "date_ist": "2026-12-22T03:42:37.137980+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2743,7 +2757,7 @@
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-22",
+  "last_longform_pub_date": "2026-12-23",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3359,5 +3373,9 @@
   "last_short_pub_2026-12-23_16": true,
   "last_short_pub_2026-12-23_16_url": "https://www.youtube.com/watch?v=3e8u8prvRck",
   "last_short_pub_2026-12-23_19": true,
-  "last_short_pub_2026-12-23_19_url": "https://www.youtube.com/watch?v=PKR_bKIu0Vk"
+  "last_short_pub_2026-12-23_19_url": "https://www.youtube.com/watch?v=PKR_bKIu0Vk",
+  "last_short_pub_2026-12-23_22": true,
+  "last_short_pub_2026-12-23_22_url": "https://www.youtube.com/watch?v=yjv9e-FGePE",
+  "last_longform_pub_2026-12-23": true,
+  "last_longform_pub_2026-12-23_url": "https://www.youtube.com/watch?v=q1ccgpY-pnQ"
 }
