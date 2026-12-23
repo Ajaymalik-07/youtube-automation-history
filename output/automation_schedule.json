@@ -2766,6 +2766,48 @@
       "url": "https://www.youtube.com/watch?v=I8EZijD-sYg",
       "date_ist": "2026-12-23T02:29:26.171249+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Akbar Refused Face: Why Akbar Refused to Face Maharana Pratap...",
+      "url": "https://www.youtube.com/watch?v=5KDNFcKyiLo",
+      "date_ist": "2026-12-24T01:17:37.143596+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Panipat Indias fate: Panipat: The day India\u2019s fate...",
+      "url": "https://www.youtube.com/watch?v=wnIoPjnWqIY",
+      "date_ist": "2026-12-24T01:22:57.376683+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Panipat destroyed entire: Panipat: How one day destroyed an entire...",
+      "url": "https://www.youtube.com/watch?v=ixfQCTDmsbA",
+      "date_ist": "2026-12-24T01:27:50.827420+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Kalinga bloodiest turning: Kalinga: The bloodiest...",
+      "url": "https://www.youtube.com/watch?v=t6bBPnzHgzE",
+      "date_ist": "2026-12-24T01:34:04.289139+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Ancient wars Battles: Ancient wars: Battles that...",
+      "url": "https://www.youtube.com/watch?v=Sk3E1R3UUbE",
+      "date_ist": "2026-12-24T01:39:24.716909+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Siege Alesia Vercingetorixs: The Siege That Almost...",
+      "url": "https://www.youtube.com/watch?v=hK6_5PJ57ZY",
+      "date_ist": "2026-12-24T02:16:14.731180+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2795,11 +2837,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-24",
+  "last_longform_date": "2026-12-25",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-24",
+  "last_longform_pub_date": "2026-12-25",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3431,5 +3473,17 @@
   "last_short_pub_2026-12-24_22": true,
   "last_short_pub_2026-12-24_22_url": "https://www.youtube.com/watch?v=DCFSEGcMO-U",
   "last_longform_pub_2026-12-24": true,
-  "last_longform_pub_2026-12-24_url": "https://www.youtube.com/watch?v=I8EZijD-sYg"
+  "last_longform_pub_2026-12-24_url": "https://www.youtube.com/watch?v=I8EZijD-sYg",
+  "last_short_pub_2026-12-25_9": true,
+  "last_short_pub_2026-12-25_9_url": "https://www.youtube.com/watch?v=5KDNFcKyiLo",
+  "last_short_pub_2026-12-25_12": true,
+  "last_short_pub_2026-12-25_12_url": "https://www.youtube.com/watch?v=wnIoPjnWqIY",
+  "last_short_pub_2026-12-25_16": true,
+  "last_short_pub_2026-12-25_16_url": "https://www.youtube.com/watch?v=ixfQCTDmsbA",
+  "last_short_pub_2026-12-25_19": true,
+  "last_short_pub_2026-12-25_19_url": "https://www.youtube.com/watch?v=t6bBPnzHgzE",
+  "last_short_pub_2026-12-25_22": true,
+  "last_short_pub_2026-12-25_22_url": "https://www.youtube.com/watch?v=Sk3E1R3UUbE",
+  "last_longform_pub_2026-12-25": true,
+  "last_longform_pub_2026-12-25_url": "https://www.youtube.com/watch?v=hK6_5PJ57ZY"
 }
