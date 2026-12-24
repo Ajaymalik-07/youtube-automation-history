@@ -2843,6 +2843,13 @@
       "url": "https://www.youtube.com/watch?v=jpAeLkPTiSQ",
       "date_ist": "2026-12-25T01:28:14.748013+05:30",
       "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Subterranean Metropolis Derinkuyu: The 18-Story Underground City...",
+      "url": "https://www.youtube.com/watch?v=ZtrDkT_GaY0",
+      "date_ist": "2026-12-25T03:27:59.822803+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2872,11 +2879,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-25",
+  "last_longform_date": "2026-12-26",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-25",
+  "last_longform_pub_date": "2026-12-26",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3530,5 +3537,7 @@
   "last_short_pub_2026-12-26_19": true,
   "last_short_pub_2026-12-26_19_url": "https://www.youtube.com/watch?v=U9iZN_pk24g",
   "last_short_pub_2026-12-26_22": true,
-  "last_short_pub_2026-12-26_22_url": "https://www.youtube.com/watch?v=jpAeLkPTiSQ"
+  "last_short_pub_2026-12-26_22_url": "https://www.youtube.com/watch?v=jpAeLkPTiSQ",
+  "last_longform_pub_2026-12-26": true,
+  "last_longform_pub_2026-12-26_url": "https://www.youtube.com/watch?v=ZtrDkT_GaY0"
 }
