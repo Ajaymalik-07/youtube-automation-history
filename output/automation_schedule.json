@@ -2850,6 +2850,48 @@
       "url": "https://www.youtube.com/watch?v=ZtrDkT_GaY0",
       "date_ist": "2026-12-25T03:27:59.822803+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Did NASA Secretly Reveal Ram Setu's Age? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=qPAcitJc7vg",
+      "date_ist": "2026-12-26T01:00:35.053935+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "\u0935\u0936\u0935\u0935\u0926\u092f\u0932\u092f: \u0915\u0948\u0938\u0947 \u0917\u093e\u092f\u092c \u0939\u0941\u0906 \u0928\u093e\u0932\u0902\u0926\u093e \u0935\u093f\u0936\u094d\u0935\u0935\u093f\u0926\u094d\u092f\u093e\u0932\u092f \u0915\u093e \u091c\u094d\u091e\u093e\u0928? #Shorts...",
+      "url": "https://www.youtube.com/watch?v=QuYKZ4rqmSo",
+      "date_ist": "2026-12-26T01:06:40.933712+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Did Nalanda Library Burn For 3 Months? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=yet9CFQL9d4",
+      "date_ist": "2026-12-26T01:11:16.940653+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Immortal Legend Ashokas: The Immortal Legend of Ashoka's Secret...",
+      "url": "https://www.youtube.com/watch?v=SeHwL7U7dR8",
+      "date_ist": "2026-12-26T01:17:26.917919+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Truth Behind Indias: The Truth Behind India\u2019s Lost Golden Cities...",
+      "url": "https://www.youtube.com/watch?v=NSGWIqAQq90",
+      "date_ist": "2026-12-26T01:24:00.143210+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Lost Maritime Empire: The Forgotten Empire That...",
+      "url": "https://www.youtube.com/watch?v=wgiVd5DdNW8",
+      "date_ist": "2026-12-26T02:06:20.705390+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2879,11 +2921,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-26",
+  "last_longform_date": "2026-12-27",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-26",
+  "last_longform_pub_date": "2026-12-27",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3539,5 +3581,17 @@
   "last_short_pub_2026-12-26_22": true,
   "last_short_pub_2026-12-26_22_url": "https://www.youtube.com/watch?v=jpAeLkPTiSQ",
   "last_longform_pub_2026-12-26": true,
-  "last_longform_pub_2026-12-26_url": "https://www.youtube.com/watch?v=ZtrDkT_GaY0"
+  "last_longform_pub_2026-12-26_url": "https://www.youtube.com/watch?v=ZtrDkT_GaY0",
+  "last_short_pub_2026-12-27_9": true,
+  "last_short_pub_2026-12-27_9_url": "https://www.youtube.com/watch?v=qPAcitJc7vg",
+  "last_short_pub_2026-12-27_12": true,
+  "last_short_pub_2026-12-27_12_url": "https://www.youtube.com/watch?v=QuYKZ4rqmSo",
+  "last_short_pub_2026-12-27_16": true,
+  "last_short_pub_2026-12-27_16_url": "https://www.youtube.com/watch?v=yet9CFQL9d4",
+  "last_short_pub_2026-12-27_19": true,
+  "last_short_pub_2026-12-27_19_url": "https://www.youtube.com/watch?v=SeHwL7U7dR8",
+  "last_short_pub_2026-12-27_22": true,
+  "last_short_pub_2026-12-27_22_url": "https://www.youtube.com/watch?v=NSGWIqAQq90",
+  "last_longform_pub_2026-12-27": true,
+  "last_longform_pub_2026-12-27_url": "https://www.youtube.com/watch?v=wgiVd5DdNW8"
 }
