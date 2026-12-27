@@ -2976,6 +2976,41 @@
       "url": "local://scheduled_queue/2026-12-29/longform",
       "date_ist": "2026-12-28T00:56:58.190203+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Illegal Secret Behind India\u2019s Most Cursed Fort #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=DxlERZCESQc",
+      "date_ist": "2026-12-28T02:31:08.135566+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The curse that destroyed a royal dynasty forever...",
+      "url": "https://www.youtube.com/watch?v=aufFmsSUw_o",
+      "date_ist": "2026-12-28T02:31:40.788877+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Is this Indian fort really haunted by a wizard? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=W2PoOM-6zfo",
+      "date_ist": "2026-12-28T02:31:53.166148+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Abandoned Haunted dark: Abandoned & Haunted: The dark secret of...",
+      "url": "https://www.youtube.com/watch?v=C4zMTRo4vc0",
+      "date_ist": "2026-12-28T02:32:02.361167+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Stone Tape Theory: Bhangarh Fort: Did the Rocks Record the Massacre?",
+      "url": "https://www.youtube.com/watch?v=3llwQtfbgqs",
+      "date_ist": "2026-12-28T02:32:42.207409+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -3009,7 +3044,7 @@
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-28",
+  "last_longform_pub_date": "2026-12-29",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3691,5 +3726,15 @@
   "last_longform_pub_2026-12-28": true,
   "last_longform_pub_2026-12-28_url": "https://www.youtube.com/watch?v=NRmX-Fo4IRM",
   "last_short_pub_2026-12-29_9": true,
-  "last_short_pub_2026-12-29_9_url": "https://www.youtube.com/watch?v=7ZNAz57VQjY"
+  "last_short_pub_2026-12-29_9_url": "https://www.youtube.com/watch?v=7ZNAz57VQjY",
+  "last_short_pub_2026-12-29_12": true,
+  "last_short_pub_2026-12-29_12_url": "https://www.youtube.com/watch?v=DxlERZCESQc",
+  "last_short_pub_2026-12-29_16": true,
+  "last_short_pub_2026-12-29_16_url": "https://www.youtube.com/watch?v=aufFmsSUw_o",
+  "last_short_pub_2026-12-29_19": true,
+  "last_short_pub_2026-12-29_19_url": "https://www.youtube.com/watch?v=W2PoOM-6zfo",
+  "last_short_pub_2026-12-29_22": true,
+  "last_short_pub_2026-12-29_22_url": "https://www.youtube.com/watch?v=C4zMTRo4vc0",
+  "last_longform_pub_2026-12-29": true,
+  "last_longform_pub_2026-12-29_url": "https://www.youtube.com/watch?v=3llwQtfbgqs"
 }
