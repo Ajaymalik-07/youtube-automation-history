@@ -2934,6 +2934,48 @@
       "url": "https://www.youtube.com/watch?v=NRmX-Fo4IRM",
       "date_ist": "2026-12-27T02:20:51.868530+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why is entering Bhangarh Fort at night strictly illegal? #Shorts...",
+      "url": "https://www.youtube.com/watch?v=7ZNAz57VQjY",
+      "date_ist": "2026-12-28T00:07:04.366085+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Kuldhara Where 5000: Kuldhara: Where did 5,000 people vanish...",
+      "url": "local://pending_quota_reset/final_short.mp4",
+      "date_ist": "2026-12-28T00:12:00.553080+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The curse that destroyed a royal dynasty forever...",
+      "url": "local://scheduled_queue/2026-12-29/short_3",
+      "date_ist": "2026-12-28T00:16:03.151771+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Is this Indian fort really haunted by a wizard? #Shorts #History",
+      "url": "local://scheduled_queue/2026-12-29/short_4",
+      "date_ist": "2026-12-28T00:20:52.693308+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Abandoned Haunted dark: Abandoned & Haunted: The dark secret of...",
+      "url": "local://scheduled_queue/2026-12-29/short_5",
+      "date_ist": "2026-12-28T00:24:14.060051+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Stone Tape Theory: Bhangarh Fort: Did the Rocks Record the Massacre?",
+      "url": "local://scheduled_queue/2026-12-29/longform",
+      "date_ist": "2026-12-28T00:56:58.190203+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -2963,7 +3005,7 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-28",
+  "last_longform_date": "2026-12-29",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
@@ -3647,5 +3689,7 @@
   "last_short_pub_2026-12-28_22": true,
   "last_short_pub_2026-12-28_22_url": "https://www.youtube.com/watch?v=eZIxlyR_KyQ",
   "last_longform_pub_2026-12-28": true,
-  "last_longform_pub_2026-12-28_url": "https://www.youtube.com/watch?v=NRmX-Fo4IRM"
+  "last_longform_pub_2026-12-28_url": "https://www.youtube.com/watch?v=NRmX-Fo4IRM",
+  "last_short_pub_2026-12-29_9": true,
+  "last_short_pub_2026-12-29_9_url": "https://www.youtube.com/watch?v=7ZNAz57VQjY"
 }
