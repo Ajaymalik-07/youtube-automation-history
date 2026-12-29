@@ -3095,6 +3095,48 @@
       "url": "local://scheduled_queue/2026-12-31/longform",
       "date_ist": "2026-12-30T02:06:50.084868+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "How Was Kailash Temple Built Top-Down 1,200 Years Ago? #Shorts...",
+      "url": "https://www.youtube.com/watch?v=JpwWkuTxCMc",
+      "date_ist": "2026-12-30T02:30:22.218018+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "1600yearold iron pillar: The 1,600-year-old iron pillar that never...",
+      "url": "https://www.youtube.com/watch?v=Z5pnSfxVM3o",
+      "date_ist": "2026-12-30T02:32:17.546271+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Lost Tech Ancients: Lost Tech: Did Ancients Have Electricity?...",
+      "url": "https://www.youtube.com/watch?v=q7caLI1l5lY",
+      "date_ist": "2026-12-30T02:32:32.405093+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Did Ancient Humans Have Laser Tech To Cut 1,000-Ton Stones?...",
+      "url": "https://www.youtube.com/watch?v=FlkmV1dK7AM",
+      "date_ist": "2026-12-30T02:33:09.263614+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "This Ancient Temple Was Built With Impossible Precision! #Shorts...",
+      "url": "https://www.youtube.com/watch?v=On4qNX-GESo",
+      "date_ist": "2026-12-30T02:34:03.568411+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Sunken City Dwarka: The 9,000-Year-Old Sunken City That Rewrites...",
+      "url": "https://www.youtube.com/watch?v=npgBhRgJdeM",
+      "date_ist": "2026-12-30T02:34:24.396813+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -3128,7 +3170,7 @@
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-30",
+  "last_longform_pub_date": "2026-12-31",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3832,5 +3874,17 @@
   "last_short_pub_2026-12-30_22": true,
   "last_short_pub_2026-12-30_22_url": "https://www.youtube.com/watch?v=__Hw1mY_yNE",
   "last_longform_pub_2026-12-30": true,
-  "last_longform_pub_2026-12-30_url": "https://www.youtube.com/watch?v=PwpjUztN2is"
+  "last_longform_pub_2026-12-30_url": "https://www.youtube.com/watch?v=PwpjUztN2is",
+  "last_short_pub_2026-12-31_9": true,
+  "last_short_pub_2026-12-31_9_url": "https://www.youtube.com/watch?v=JpwWkuTxCMc",
+  "last_short_pub_2026-12-31_12": true,
+  "last_short_pub_2026-12-31_12_url": "https://www.youtube.com/watch?v=Z5pnSfxVM3o",
+  "last_short_pub_2026-12-31_16": true,
+  "last_short_pub_2026-12-31_16_url": "https://www.youtube.com/watch?v=q7caLI1l5lY",
+  "last_short_pub_2026-12-31_19": true,
+  "last_short_pub_2026-12-31_19_url": "https://www.youtube.com/watch?v=FlkmV1dK7AM",
+  "last_short_pub_2026-12-31_22": true,
+  "last_short_pub_2026-12-31_22_url": "https://www.youtube.com/watch?v=On4qNX-GESo",
+  "last_longform_pub_2026-12-31": true,
+  "last_longform_pub_2026-12-31_url": "https://www.youtube.com/watch?v=npgBhRgJdeM"
 }
