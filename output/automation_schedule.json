@@ -3137,6 +3137,48 @@
       "url": "https://www.youtube.com/watch?v=npgBhRgJdeM",
       "date_ist": "2026-12-30T02:34:24.396813+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Deadly Mistake That Ruined India For 800 Years! #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=M-l7fqJwSMU",
+      "date_ist": "2026-12-31T01:57:24.353592+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "HistoryChanging Battles Happen: Why Did 3 History-Changing Battles...",
+      "url": "https://www.youtube.com/watch?v=TvLGqKMLkNY",
+      "date_ist": "2026-12-31T02:03:19.543990+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Emperor Ashoka Gave Up Everything AFTER Winning? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=WHNQrICAY_8",
+      "date_ist": "2026-12-31T02:07:46.875614+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Prithviraj Chauhan Forgave His Enemy 16 Times? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=jXF-eZfudqI",
+      "date_ist": "2026-12-31T02:13:40.002094+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Ancient Kings Fought With Venomous Snake Bombs? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=g23d7g7uBD0",
+      "date_ist": "2026-12-31T02:19:15.185793+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Battle Hydaspes Alexander: When Alexander Faced...",
+      "url": "https://www.youtube.com/watch?v=XyYFsHSZ6vA",
+      "date_ist": "2026-12-31T02:57:26.965274+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -3166,11 +3208,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2026-12-31",
+  "last_longform_date": "2027-01-01",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2026-12-31",
+  "last_longform_pub_date": "2027-01-01",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3886,5 +3928,17 @@
   "last_short_pub_2026-12-31_22": true,
   "last_short_pub_2026-12-31_22_url": "https://www.youtube.com/watch?v=On4qNX-GESo",
   "last_longform_pub_2026-12-31": true,
-  "last_longform_pub_2026-12-31_url": "https://www.youtube.com/watch?v=npgBhRgJdeM"
+  "last_longform_pub_2026-12-31_url": "https://www.youtube.com/watch?v=npgBhRgJdeM",
+  "last_short_pub_2027-01-01_9": true,
+  "last_short_pub_2027-01-01_9_url": "https://www.youtube.com/watch?v=M-l7fqJwSMU",
+  "last_short_pub_2027-01-01_12": true,
+  "last_short_pub_2027-01-01_12_url": "https://www.youtube.com/watch?v=TvLGqKMLkNY",
+  "last_short_pub_2027-01-01_16": true,
+  "last_short_pub_2027-01-01_16_url": "https://www.youtube.com/watch?v=WHNQrICAY_8",
+  "last_short_pub_2027-01-01_19": true,
+  "last_short_pub_2027-01-01_19_url": "https://www.youtube.com/watch?v=jXF-eZfudqI",
+  "last_short_pub_2027-01-01_22": true,
+  "last_short_pub_2027-01-01_22_url": "https://www.youtube.com/watch?v=g23d7g7uBD0",
+  "last_longform_pub_2027-01-01": true,
+  "last_longform_pub_2027-01-01_url": "https://www.youtube.com/watch?v=XyYFsHSZ6vA"
 }
