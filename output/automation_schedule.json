@@ -3221,6 +3221,20 @@
       "url": "local://scheduled_queue/2027-01-02/longform",
       "date_ist": "2027-01-01T01:29:18.955947+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "This Sunken City Was Hidden Underwater For 1,200 Years #Shorts...",
+      "url": "https://www.youtube.com/watch?v=SS_YjuKmyaM",
+      "date_ist": "2027-01-01T02:15:02.737394+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Subterranean Megacity Derinkuyu: The 18-Story Underground City...",
+      "url": "https://www.youtube.com/watch?v=nVkTHPugGW0",
+      "date_ist": "2027-01-01T02:15:28.908372+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -3254,7 +3268,7 @@
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2027-01-01",
+  "last_longform_pub_date": "2027-01-02",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -3990,5 +4004,9 @@
   "last_short_pub_2027-01-02_16": true,
   "last_short_pub_2027-01-02_16_url": "https://www.youtube.com/watch?v=Ps6vNdblHpU",
   "last_short_pub_2027-01-02_19": true,
-  "last_short_pub_2027-01-02_19_url": "https://www.youtube.com/watch?v=v6K9Fiti5Bc"
+  "last_short_pub_2027-01-02_19_url": "https://www.youtube.com/watch?v=v6K9Fiti5Bc",
+  "last_short_pub_2027-01-02_22": true,
+  "last_short_pub_2027-01-02_22_url": "https://www.youtube.com/watch?v=SS_YjuKmyaM",
+  "last_longform_pub_2027-01-02": true,
+  "last_longform_pub_2027-01-02_url": "https://www.youtube.com/watch?v=nVkTHPugGW0"
 }
