@@ -3235,6 +3235,48 @@
       "url": "https://www.youtube.com/watch?v=nVkTHPugGW0",
       "date_ist": "2027-01-01T02:15:28.908372+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "NASA Found Proof Ram Setu Isn't Natural? #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=UzOhV7CXTr8",
+      "date_ist": "2027-01-02T02:35:11.872749+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Why Every Male Owner of Koh-i-Noor Died Mysteriously! #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=xPDSaqLbst0",
+      "date_ist": "2027-01-02T02:47:53.394940+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The Deadly Curse Behind the Stolen Koh-i-Noor!...",
+      "url": "https://www.youtube.com/watch?v=X98kSvLNtMg",
+      "date_ist": "2027-01-02T03:06:58.189917+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret Temple Vault Science Refuses To Open #Shorts #History",
+      "url": "https://www.youtube.com/watch?v=a3VSJnMBODE",
+      "date_ist": "2027-01-02T03:13:06.037404+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The True Reason Alexander Failed to Conquer India!...",
+      "url": "https://www.youtube.com/watch?v=Ym_qJS-Hou0",
+      "date_ist": "2027-01-02T03:18:42.374182+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "Emperor Ashokas Nine: Emperor Ashoka's 9 Unknown Men: History's...",
+      "url": "https://www.youtube.com/watch?v=5AuPTG5lPMU",
+      "date_ist": "2027-01-02T03:57:24.985685+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -3264,11 +3306,11 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2027-01-02",
+  "last_longform_date": "2027-01-03",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
-  "last_longform_pub_date": "2027-01-02",
+  "last_longform_pub_date": "2027-01-03",
   "last_short_pub_2026-10-30_9": true,
   "last_short_pub_2026-10-30_12": true,
   "last_short_pub_2026-10-30_16": true,
@@ -4008,5 +4050,17 @@
   "last_short_pub_2027-01-02_22": true,
   "last_short_pub_2027-01-02_22_url": "https://www.youtube.com/watch?v=SS_YjuKmyaM",
   "last_longform_pub_2027-01-02": true,
-  "last_longform_pub_2027-01-02_url": "https://www.youtube.com/watch?v=nVkTHPugGW0"
+  "last_longform_pub_2027-01-02_url": "https://www.youtube.com/watch?v=nVkTHPugGW0",
+  "last_short_pub_2027-01-03_9": true,
+  "last_short_pub_2027-01-03_9_url": "https://www.youtube.com/watch?v=UzOhV7CXTr8",
+  "last_short_pub_2027-01-03_12": true,
+  "last_short_pub_2027-01-03_12_url": "https://www.youtube.com/watch?v=xPDSaqLbst0",
+  "last_short_pub_2027-01-03_16": true,
+  "last_short_pub_2027-01-03_16_url": "https://www.youtube.com/watch?v=X98kSvLNtMg",
+  "last_short_pub_2027-01-03_19": true,
+  "last_short_pub_2027-01-03_19_url": "https://www.youtube.com/watch?v=a3VSJnMBODE",
+  "last_short_pub_2027-01-03_22": true,
+  "last_short_pub_2027-01-03_22_url": "https://www.youtube.com/watch?v=Ym_qJS-Hou0",
+  "last_longform_pub_2027-01-03": true,
+  "last_longform_pub_2027-01-03_url": "https://www.youtube.com/watch?v=5AuPTG5lPMU"
 }
