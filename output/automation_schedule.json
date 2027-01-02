@@ -3277,6 +3277,48 @@
       "url": "https://www.youtube.com/watch?v=5AuPTG5lPMU",
       "date_ist": "2027-01-02T03:57:24.985685+05:30",
       "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of The Lost River That Built India's First Cities!...",
+      "url": "local://pending_quota_reset/final_short.mp4",
+      "date_ist": "2027-01-03T00:36:14.116336+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Mesopotamias Rivers Curse: Why Did Mesopotamia's Rivers Curse...",
+      "url": "local://scheduled_queue/2027-01-04/short_2",
+      "date_ist": "2027-01-03T00:40:48.413085+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "Mesopotamias Rivers Curse: Why Did Mesopotamia's Rivers Curse...",
+      "url": "local://scheduled_queue/2027-01-04/short_3",
+      "date_ist": "2027-01-03T00:44:19.095652+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "\u092e\u0938\u092a\u091f\u092e\u092f: \u092e\u0947\u0938\u094b\u092a\u094b\u091f\u093e\u092e\u093f\u092f\u093e \u0915\u0940 \u0907\u0938 \u0932\u093f\u092a\u093f \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u091b\u093f\u092a\u093e \u0939\u0948? #Shorts #History",
+      "url": "local://scheduled_queue/2027-01-04/short_4",
+      "date_ist": "2027-01-03T00:48:20.338047+05:30",
+      "score": 100
+    },
+    {
+      "type": "short",
+      "title": "The Secret of Rivers That Carved Empires Out of Nowhere! #Shorts...",
+      "url": "local://scheduled_queue/2027-01-04/short_5",
+      "date_ist": "2027-01-03T00:51:55.395892+05:30",
+      "score": 100
+    },
+    {
+      "type": "longform",
+      "title": "The Secret of Saraswati River Lost: The Myth That Was Real: The...",
+      "url": "local://scheduled_queue/2027-01-04/longform",
+      "date_ist": "2027-01-03T01:19:47.690574+05:30",
+      "score": 100
     }
   ],
   "slot_performance": {
@@ -3306,7 +3348,7 @@
       "avg_views": 0
     }
   },
-  "last_longform_date": "2027-01-03",
+  "last_longform_date": "2027-01-04",
   "last_shorts_date": "2026-10-30",
   "last_short_pub_2026-10-29_9": true,
   "last_short_pub_2026-10-29_12": true,
